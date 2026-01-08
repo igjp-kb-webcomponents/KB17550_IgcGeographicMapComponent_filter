@@ -1,0 +1,23 @@
+{
+  "name": "igc-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5"
+  },
+  "dependencies": {
+    "@infragistics/igniteui-webcomponents-core": "^6.3.1",
+    "@infragistics/igniteui-webcomponents-grids": "^6.2.2",
+    "@infragistics/igniteui-webcomponents-charts": "^6.3.1",
+    "@infragistics/igniteui-webcomponents-maps": "^6.3.1",
+    "igniteui-webcomponents": "^6.4.0"
+  }
+}
