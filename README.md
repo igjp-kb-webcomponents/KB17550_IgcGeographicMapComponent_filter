@@ -1,0 +1,2 @@
+# KB17550_IgcGeographicMapComponent_filter
+IgcGeographicMapComponent - 背景地図を薄く表示する
